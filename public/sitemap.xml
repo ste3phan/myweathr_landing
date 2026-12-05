@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://myweathr.io/en/changelog/"/>
   </url>
   <url>
+    <loc>https://myweathr.io/en/headwind-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myweathr.io/en/headwind-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myweathr.io/de/gegenwind-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myweathr.io/en/headwind-calculator/"/>
+  </url>
+  <url>
+    <loc>https://myweathr.io/de/gegenwind-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://myweathr.io/en/headwind-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://myweathr.io/de/gegenwind-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://myweathr.io/en/headwind-calculator/"/>
+  </url>
+  <url>
     <loc>https://myweathr.io/en/imprint/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://myweathr.io/en/imprint/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://myweathr.io/de/imprint/"/>

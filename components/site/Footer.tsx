@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { site } from '../../site.config'
-import type { Alternates, Lang, Messages } from '../../lib/i18n'
+import { calculatorPath, type Alternates, type Lang, type Messages } from '../../lib/i18n'
 import type { RaceLink, UseCaseLink } from '../../lib/content'
 import { LangLinks } from './Header'
 import { Icon } from './ui'
@@ -32,6 +32,9 @@ export default function Footer({ lang, t, useCases, raceLinks, alternates }: Pro
                 {u.shortTitle}
               </Link>
             ))}
+            <Link href={calculatorPath(lang)} className={a}>
+              {t.calculator.navTitle}
+            </Link>
           </nav>
           <nav aria-label={t.footer.races} className={col}>
             <span className="label">{t.footer.races}</span>

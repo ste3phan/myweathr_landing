@@ -4,6 +4,8 @@ import path from 'path'
 
 const SITE = 'https://myweathr.io'
 const LANGS = ['en', 'de']
+// Keep in sync with locales/<lang>.ts → calculator.slug
+const CALCULATOR = { en: 'headwind-calculator', de: 'gegenwind-rechner' }
 const root = process.cwd()
 const json = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 const list = (dir) =>
@@ -17,6 +19,7 @@ const groups = [
   Object.fromEntries(LANGS.map((l) => [l, `/${l}/`])),
   Object.fromEntries(LANGS.map((l) => [l, `/${l}/races/`])),
   Object.fromEntries(LANGS.map((l) => [l, `/${l}/changelog/`])),
+  Object.fromEntries(LANGS.map((l) => [l, `/${l}/${CALCULATOR[l]}/`])),
   ...['imprint', 'terms', 'privacy', 'delete-account'].map((p) => Object.fromEntries(LANGS.map((l) => [l, `/${l}/${p}/`]))),
   ...races.map((r) => Object.fromEntries(LANGS.map((l) => [l, `/${l}/races/${r.slug}/`]))),
   ...features.en.map((u) =>
@@ -69,6 +72,10 @@ Key facts:
 ## Features
 
 ${features.en.map((u) => `- [${u.navTitle}](${SITE}/en/features/${u.slug}/): ${fill(u.description)}${de[u.id] ? ` German: ${SITE}/de/features/${de[u.id].slug}/` : ''}`).join('\n')}
+
+## Free tools
+
+- [Headwind calculator](${SITE}/en/${CALCULATOR.en}/): How many minutes does wind cost on an out-and-back ride? Same power both ways, headwind out, tailwind back – the wind never evens out. German: ${SITE}/de/${CALCULATOR.de}/
 
 ## Race wind forecasts
 

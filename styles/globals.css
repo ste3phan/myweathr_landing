@@ -381,6 +381,13 @@
     color: var(--fg);
   }
 
+  /* Calculator sliders */
+  .calc-range {
+    accent-color: var(--brand-strong);
+    height: 28px;
+    cursor: pointer;
+  }
+
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
