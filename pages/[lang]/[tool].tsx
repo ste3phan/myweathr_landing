@@ -7,6 +7,7 @@ import Seo from '../../components/site/Seo'
 import { Breadcrumb } from '../../components/site/PageBits'
 import { Icon, tx } from '../../components/site/ui'
 import HeadwindCalculator from '../../components/calculator/HeadwindCalculator'
+import HowItWorks from '../../components/calculator/HowItWorks'
 
 // Free tools. Today: the headwind calculator at /en/headwind-calculator/ and /de/gegenwind-rechner/.
 // The slug per language lives in locales/<lang>.ts → calculator.slug.
@@ -62,8 +63,12 @@ export default function ToolPage({ lang, chrome }: Props) {
             <span className="eyebrow !text-brand-strong dark:!text-brand">{c.eyebrow}</span>
             <h1 className="h1-page">{c.title}</h1>
             <p className="lead">{c.intro}</p>
+            <a href="#calc-how" className="link self-start text-[15px] font-semibold">
+              {c.howTitle} ↓
+            </a>
           </div>
           <HeadwindCalculator lang={lang} t={t} path={path} />
+          <HowItWorks t={t} />
         </div>
       </section>
 

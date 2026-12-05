@@ -340,6 +340,16 @@ const de: typeof en = {
     teaserTitle: 'Hin gegen den Wind, zurück mit ihm – das gleicht sich aus. Oder?',
     teaserText: 'Tut es nicht. Auf 40 km hin und zurück mit 20 km/h Wind verlierst du rund 10 Minuten. Probier es mit deinen Werten.',
     teaserCta: 'Gegenwind-Rechner öffnen',
+    howTitle: 'So rechnet der Rechner',
+    howSteps: [
+      { title: 'Eine gerade Strecke, hin und zurück', text: 'Flach, die Hälfte der Distanz hin, die Hälfte zurück. Keine Kurven, keine Steigungen.' },
+      { title: 'Wind entlang der Strecke', text: 'Auf dem Hinweg kommt der Wind genau von vorn, auf dem Rückweg genau von hinten – die ganze Fahrt gleich stark.' },
+      { title: 'Gleiche Anstrengung auf beiden Wegen', text: 'Du fährst mit der Leistung, die du bei Windstille für dein Tempo brauchst – gegen den Wind wirst du langsamer, mit ihm schneller.' },
+    ],
+    howNote: 'Das ist der klarste Fall für den Mythos „gleicht sich aus“. Auf einer echten Route kommt der Wind oft von der Seite, Wald und Häuser schützen, und er ändert sich stündlich – der echte Zeitverlust ist meist kleiner, verschwindet aber nie.',
+    howOut: 'hin',
+    howBack: 'zurück',
+    howWind: 'Wind',
     faqTitle: 'Fragen zum Wind',
     faq: [
       {

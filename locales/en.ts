@@ -340,6 +340,16 @@ const en = {
     teaserTitle: 'Out into the wind, back with it – it evens out. Right?',
     teaserText: 'It doesn’t. On a 40 km out-and-back with 20 km/h of wind you lose around 10 minutes. Try it with your numbers.',
     teaserCta: 'Open the headwind calculator',
+    howTitle: 'How the calculator works',
+    howSteps: [
+      { title: 'A straight line, out and back', text: 'Flat road, half the distance out, half back. No bends, no climbs.' },
+      { title: 'Wind along the road', text: 'On the way out the wind comes straight at you, on the way back straight from behind – the same strength all ride.' },
+      { title: 'Same effort both ways', text: 'You ride with the power you need for your still-air speed – into the wind you get slower, with it faster.' },
+    ],
+    howNote: 'That is the clearest case for the myth “it evens out”. On a real route the wind hits you from the side, trees and houses shelter you and it changes by the hour – so the real cost is usually lower, but it never disappears.',
+    howOut: 'out',
+    howBack: 'back',
+    howWind: 'wind',
     faqTitle: 'Questions about wind',
     faq: [
       {
