@@ -20,6 +20,7 @@ Key facts:
 
 ## Race wind forecasts
 
+- [IRONMAN Western Australia 2026 · Asia-Pacific Championship · Bike 180 km](https://myweathr.io/en/races/ironman-western-australia-2026/): Quietly unforgiving: 67% crosswind from the south-east along Geographe Bay, gusts up to 20 km/h – hours of holding your line. Tailwind Score 50/100.
 - [IRONMAN Cozumel 2026 · Latin American Championship · Bike 180 km](https://myweathr.io/en/races/ironman-cozumel-2026/): A rumour of wind: a light easterly, gusts up to 8 km/h. Over three laps the heat decides, not the wind. Tailwind Score 54/100.
 - [T100 Dubai 2026 · Bike 80 km](https://myweathr.io/en/races/t100-dubai-2026/): No shelter, no free ride: 80 km along the coast with the wind from the north-west. Tailwind Score 50/100.
 - [La Vuelta 2026 · Stage 11 · Cartagena → Lorca](https://myweathr.io/en/races/vuelta-2026-stage-11/): 54% tailwind from the east. Echelon risk: low. Tailwind Score 63/100.

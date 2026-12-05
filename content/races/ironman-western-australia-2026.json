@@ -1,0 +1,41 @@
+{
+  "slug": "ironman-western-australia-2026",
+  "order": 0,
+  "type": "triathlon",
+  "series": "IRONMAN Western Australia 2026",
+  "shortName": { "en": "IRONMAN Western Australia", "de": "IRONMAN Western Australia" },
+  "name": { "en": "IRONMAN Western Australia 2026 · Asia-Pacific Championship · Bike 180 km", "de": "IRONMAN Western Australia 2026 · Asien-Pazifik-Meisterschaft · Rad 180 km" },
+  "cardTitle": { "en": "Busselton · Bike 180 km", "de": "Busselton · Rad 180 km" },
+  "breadcrumb": { "en": "IRONMAN Western Australia", "de": "IRONMAN Western Australia" },
+  "date": "2026-12-06",
+  "startTime": null,
+  "utcOffset": "+08:00",
+  "venue": { "name": "Busselton", "locality": "Busselton", "region": "Western Australia", "country": "AU" },
+  "organizer": { "name": "The IRONMAN Group", "url": "https://www.ironman.com" },
+  "distances": [
+    { "label": { "en": "Bike", "de": "Rad" }, "km": 180 },
+    { "label": { "en": "Run", "de": "Laufen" }, "km": 42.2 }
+  ],
+  "note": {
+    "en": "Quietly unforgiving: 67% crosswind from the south-east along Geographe Bay, gusts up to 20 km/h – hours of holding your line.",
+    "de": "Leise unerbittlich: 67 % Seitenwind aus Südost entlang der Geographe Bay, Böen bis 20 km/h – stundenlang die Linie halten."
+  },
+  "image": "/images/races/ironman-western-australia-2026.png",
+  "imageWidth": 1080,
+  "imageHeight": 675,
+  "imageAlt": {
+    "en": "IRONMAN Western Australia 2026 bike course from Busselton along Geographe Bay towards Capel, coloured by forecast wind – mostly crosswind with headwind stretches near Tuart Forest",
+    "de": "IRONMAN Western Australia 2026, Radstrecke von Busselton entlang der Geographe Bay Richtung Capel, nach prognostiziertem Wind eingefärbt – überwiegend Seitenwind, Gegenwind am Tuart Forest"
+  },
+  "tailwindScore": 50,
+  "shares": { "tail": 15, "cross": 67, "head": 17 },
+  "windDirection": "SE",
+  "gustsKmh": 20,
+  "rainPct": null,
+  "tempC": 18,
+  "echelonRisk": null,
+  "weatherSource": "Apple Weather",
+  "instagramUrl": null,
+  "sections": [],
+  "relatedFeatures": ["crosswind-echelons", "plan-ride"]
+}

@@ -16,7 +16,8 @@ export type Race = {
   cardTitle: L
   breadcrumb: L
   date: string
-  startTime: string
+  /** Local start time HH:MM, or null when unknown */
+  startTime: string | null
   /** Local UTC offset on race day, e.g. +02:00 (CEST) */
   utcOffset: string
   venue: { name: string; locality: string; region: string; country: string }

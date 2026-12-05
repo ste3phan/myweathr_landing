@@ -60,7 +60,7 @@ export default function RacePage({ lang, chrome, race, others, features }: Props
   const kicker = [
     tri ? t.event.triathlon : t.event.road,
     dateLong,
-    `${t.event.start} ${race.startTime}`,
+    ...(race.startTime ? [`${t.event.start} ${race.startTime}`] : []),
     ...race.distances.map((d) => `${d.label[lang]} ${formatNumber(d.km, lang)} km`),
   ].join(' · ')
   const pct = (v: number | null) => (v == null ? '–' : `${formatNumber(v, lang)} %`)
@@ -73,7 +73,7 @@ export default function RacePage({ lang, chrome, race, others, features }: Props
       '@context': 'https://schema.org',
       '@type': 'SportsEvent',
       name: race.name[lang],
-      startDate: `${race.date}T${race.startTime}:00${race.utcOffset}`,
+      startDate: race.startTime ? `${race.date}T${race.startTime}:00${race.utcOffset}` : race.date,
       endDate: race.date,
       eventStatus: 'https://schema.org/EventScheduled',
       eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
