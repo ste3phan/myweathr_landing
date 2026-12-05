@@ -18,6 +18,10 @@ Key facts:
 - [Best start time for your ride](https://myweathr.io/en/features/best-start-time/): The wind turns during the day. myweathr checks your route against every start time in your window and recommends when to leave – for tailwind, dry roads or both. German: https://myweathr.io/de/features/beste-startzeit/
 - [Crosswind & echelons](https://myweathr.io/en/features/crosswind-echelons/): Echelon Analysis scores the crosswind risk of every sector of your route with surface-aware physics and land-use data – so you know where the group will split. German: https://myweathr.io/de/features/seitenwind-windkanten/
 
+## Free tools
+
+- [Headwind calculator](https://myweathr.io/en/headwind-calculator/): How many minutes does wind cost on an out-and-back ride? Same power both ways, headwind out, tailwind back – the wind never evens out. German: https://myweathr.io/de/gegenwind-rechner/
+
 ## Race wind forecasts
 
 - [IRONMAN Western Australia 2026 · Asia-Pacific Championship · Bike 180 km](https://myweathr.io/en/races/ironman-western-australia-2026/): Quietly unforgiving: 67% crosswind from the south-east along Geographe Bay, gusts up to 20 km/h – hours of holding your line. Tailwind Score 50/100.

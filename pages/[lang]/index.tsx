@@ -11,6 +11,7 @@ import HowItWorks from '../../components/home/HowItWorks'
 import Features from '../../components/home/Features'
 import Accuracy from '../../components/home/Accuracy'
 import Races from '../../components/home/Races'
+import CalculatorTeaser from '../../components/home/CalculatorTeaser'
 import Pricing from '../../components/home/Pricing'
 import Faq from '../../components/home/Faq'
 
@@ -50,6 +51,7 @@ export default function Home({ lang, chrome, races }: Props) {
       <Features t={t} lang={lang} useCases={chrome.useCases} />
       <Accuracy t={t} />
       <Races t={t} lang={lang} races={races} />
+      <CalculatorTeaser t={t} lang={lang} />
       <Pricing t={t} />
       <Faq t={t} />
       <CtaBand t={t} title={t.cta.title} sub={t.cta.sub} />

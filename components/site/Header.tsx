@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { useEffect, useRef } from 'react'
 import { useRouter } from 'next/router'
 import { site } from '../../site.config'
-import { ALL_LANGS, isLang, type Alternates, type Lang, type Messages } from '../../lib/i18n'
+import { ALL_LANGS, calculatorPath, isLang, type Alternates, type Lang, type Messages } from '../../lib/i18n'
 import type { UseCaseLink } from '../../lib/content'
 import { Icon } from './ui'
 
@@ -136,6 +136,15 @@ export default function Header({ lang, t, useCases, alternates, current }: Props
                   <span className="text-sm text-muted">{u.navSub}</span>
                 </Link>
               ))}
+              <Link
+                href={calculatorPath(lang)}
+                className="mt-1 flex flex-col gap-0.5 rounded-[10px] border-t border-line px-3.5 pb-3 pt-3.5 text-fg no-underline hover:bg-surface-2"
+              >
+                <strong className="text-[15px]">
+                  {t.calculator.navTitle} <span className="pill pill-free ml-1 !px-2 !py-0.5 !text-[10px]">{t.tiers.free}</span>
+                </strong>
+                <span className="text-sm text-muted">{t.calculator.navSub}</span>
+              </Link>
             </div>
           </details>
           {anchors.map((a) => (
@@ -197,6 +206,9 @@ export default function Header({ lang, t, useCases, alternates, current }: Props
                     {u.navTitle}
                   </Link>
                 ))}
+                <Link href={calculatorPath(lang)} className="flex min-h-[48px] items-center text-lg font-bold text-fg no-underline">
+                  {t.calculator.navTitle}
+                </Link>
                 <span className="my-2 h-px bg-line" />
                 {anchors.map((a) => (
                   <a key={a.href} href={a.href} className="flex min-h-[48px] items-center text-lg font-bold text-fg no-underline">

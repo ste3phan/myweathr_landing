@@ -47,3 +47,6 @@ export function formatDate(iso: string, lang: Lang, opts: Intl.DateTimeFormatOpt
 export function formatNumber(n: number, lang: Lang) {
   return new Intl.NumberFormat(lang === 'de' ? 'de-DE' : 'en-GB').format(n)
 }
+
+/** Path of the free headwind calculator in a language (slug lives in locales → calculator.slug). */
+export const calculatorPath = (lang: Lang) => `/${lang}/${getMessages(lang).calculator.slug}/`
