@@ -227,7 +227,7 @@ export default function RacePage({ lang, chrome, race, others, features }: Props
           ) : (
             <div className="flex flex-col gap-4">
               <h2 className="h2">{t.event.keyTakeaways}</h2>
-              <p className="lead">{race.note[lang]}</p>
+              <p className="lead max-w-[68ch]">{(race.summary ?? race.note)[lang]}</p>
             </div>
           )}
           <p className="m-0 self-end text-sm leading-normal text-muted lg:col-span-2">{t.event.disclaimer}</p>

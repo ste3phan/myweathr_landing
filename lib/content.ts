@@ -24,6 +24,8 @@ export type Race = {
   organizer: { name: string; url: string }
   distances: { label: L; km: number }[]
   note: L
+  /** Optional longer summary for the "Key takeaways" block (falls back to note) */
+  summary?: L
   image: string
   imageWidth: number
   imageHeight: number

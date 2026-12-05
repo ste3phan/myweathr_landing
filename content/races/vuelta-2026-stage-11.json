@@ -37,6 +37,10 @@
     "en": "54% tailwind from the east. Echelon risk: low.",
     "de": "54 % Rückenwind aus Ost. Windkanten-Risiko: gering."
   },
+  "summary": {
+    "en": "Green all the way, then Lorca: 54% of the stage runs with a tailwind from the east, gusts up to 16 km/h, 31.9 °C. Echelon risk is low (index 36) – but one sector towards the finish is flagged, and one split is all it takes.",
+    "de": "Grün bis kurz vor Lorca: 54 % der Etappe laufen mit Rückenwind aus Ost, Böen bis 16 km/h, 31,9 °C. Das Windkanten-Risiko ist gering (Index 36) – aber ein Sektor Richtung Ziel ist markiert, und eine Windkante reicht."
+  },
   "image": "/images/races/vuelta-2026-stage-11.png",
   "imageWidth": 1096,
   "imageHeight": 685,
