@@ -308,7 +308,7 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
       </section>
 
       {/* Result */}
-      <section aria-labelledby="calc-result" aria-live="polite" className="flex flex-col gap-5 rounded-[20px] bg-navy p-5 text-[#f1f5f9] sm:p-7 lg:sticky lg:top-6">
+      <section aria-labelledby="calc-result" aria-live="polite" className="flex flex-col gap-5 rounded-[20px] bg-navy p-5 text-[#f1f5f9] sm:p-7">
         <h2 id="calc-result" className="label !text-[#7fd6e6]">
           {c.resultLabel}
         </h2>
