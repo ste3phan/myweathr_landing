@@ -127,6 +127,27 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
   const [busy, setBusy] = useState(false)
   const [ctaHref, setCtaHref] = useState(`${site.webAppUrl}/?${UTM}`)
   const ready = useRef(false)
+  const inputsRef = useRef<HTMLElement>(null)
+  const resultRef = useRef<HTMLDivElement>(null) // the big number
+  const [showBar, setShowBar] = useState(false)
+
+  // Mobile result bar: visible while the inputs are on screen but the result card is not
+  useEffect(() => {
+    const inputs = inputsRef.current
+    const result = resultRef.current
+    if (!inputs || !result || typeof IntersectionObserver === 'undefined') return
+    const seen = { inputs: false, result: false }
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.target === inputs) seen.inputs = e.isIntersecting
+        if (e.target === result) seen.result = e.isIntersecting
+      }
+      setShowBar(seen.inputs && !seen.result)
+    })
+    io.observe(inputs)
+    io.observe(result)
+    return () => io.disconnect()
+  }, [])
 
   // Read shared link parameters + remembered units after mount (keeps static HTML = defaults)
   useEffect(() => {
@@ -198,7 +219,8 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
       const text = c.shareText.replace('{loss}', lossText).replace('{dist}', dist)
       track('calculator-shared', { label: format })
       if (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], text, url })
+        // No separate `url`: many share targets then send only the link and drop the image.
+        await navigator.share({ files: [file], text: `${text} ${url}` })
         setStatus(c.shared)
       } else {
         const a = document.createElement('a')
@@ -252,17 +274,7 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
   return (
     <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-8">
       {/* Inputs */}
-      <section aria-labelledby="calc-inputs" className="card flex flex-col gap-6 p-5 sm:p-7">
-        {/* Mobile: live result stays visible while moving the sliders */}
-        <div
-          aria-hidden="true"
-          className="sticky top-2 z-10 -mx-2 -mt-2 flex items-center justify-between gap-3 rounded-xl bg-navy px-4 py-2.5 text-[#f1f5f9] shadow-card lg:hidden"
-        >
-          <span className="text-sm font-semibold text-[#a9bcd8]">{c.resultLabel}</span>
-          <span className="font-mono text-2xl font-semibold">
-            +{lossText} <span className="text-base text-[#a9bcd8]">{c.min}</span>
-          </span>
-        </div>
+      <section ref={inputsRef} aria-labelledby="calc-inputs" className="card flex flex-col gap-6 p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 id="calc-inputs" className="m-0 text-xl font-extrabold">
             {c.inputs}
@@ -312,7 +324,7 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
         <h2 id="calc-result" className="label !text-[#7fd6e6]">
           {c.resultLabel}
         </h2>
-        <div className="-mt-2 flex items-baseline gap-3">
+        <div ref={resultRef} className="-mt-2 flex items-baseline gap-3">
           <span className="font-mono text-[clamp(64px,12vw,112px)] font-semibold leading-none tracking-[-0.04em]">+{lossText}</span>
           <span className="text-2xl font-bold text-[#a9bcd8]">{c.min}</span>
         </div>
@@ -375,6 +387,19 @@ export default function HeadwindCalculator({ lang, t, path }: { lang: Lang; t: M
         <a className="btn btn-primary" href={ctaHref} onClick={() => track('calculator-cta')}>
           {tx(c.ctaButton)} →
         </a>
+      </div>
+
+      {/* Mobile: live result at the bottom while the inputs are on screen and the result card is not */}
+      <div
+        aria-hidden="true"
+        className={`fixed inset-x-3 bottom-3 z-30 flex items-center justify-between gap-3 rounded-2xl bg-navy px-4 py-3 text-[#f1f5f9] shadow-[0_8px_30px_rgba(0,0,0,.35)] transition-[opacity,transform] duration-200 lg:hidden ${
+          showBar ? 'opacity-100' : 'pointer-events-none translate-y-4 opacity-0'
+        }`}
+      >
+        <span className="text-sm font-semibold text-[#a9bcd8]">{c.resultLabel}</span>
+        <span className="font-mono text-2xl font-semibold">
+          +{lossText} <span className="text-base text-[#a9bcd8]">{c.min}</span>
+        </span>
       </div>
     </div>
   )
